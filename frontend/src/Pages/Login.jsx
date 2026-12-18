@@ -30,7 +30,7 @@ function Login(){
         <div className="min-h-screen flex items-center justify-center px-4">
             <div className="w-full max-w-md bg-white shadow-xl rounded-2xl p-8">
                 <h1 className="text-3xl font-bold text-center">
-                    Welcome to home</h1>
+                    Welcome back</h1>
                 <p className="text-center text-gray-500 mt-2">Login to your account</p>
                 <form onSubmit={handleSubmit}className="mt-8 space-y-5">
                     <input type="text" name="email" placeholder="example@gmail.com" className="w-full border border-gray-300 rounded-lg px-4 py-3 outline:none focus:ring-2 focus:ring-blue-500" required onChange={handleChange} value={formData.email}/>
